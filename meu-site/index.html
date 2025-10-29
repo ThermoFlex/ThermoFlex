@@ -1,0 +1,138 @@
+<!-- ThermoFlex Website (Responsivo) -->
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ThermoFlex — A camisa que entende o seu corpo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html, body {
+      scroll-behavior: smooth;
+      scroll-snap-type: y mandatory;
+      margin: 0;
+    }
+    section {
+      scroll-snap-align: start;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans overflow-x-hidden">
+
+  <!-- Navbar -->
+  <header class="flex flex-col sm:flex-row justify-between items-center p-4 sm:p-6 bg-white shadow-md sticky top-0 z-50">
+    <h1 class="text-2xl font-bold text-black flex items-center gap-2 mb-2 sm:mb-0">
+      <img src="imagens/logo.png" alt="Logo ThermoFlex" class="h-10 sm:h-12">
+      ThermoFlex
+    </h1>
+    <nav class="flex flex-wrap justify-center gap-4 sm:gap-6">
+      <a href="#home" class="hover:text-blue-600">Home</a>
+      <a href="#sobre" class="hover:text-blue-600">Sobre</a>
+      <a href="#produtos" class="hover:text-blue-600">Produtos</a>
+      <a href="#inovacao" class="hover:text-blue-600">Inovação</a>
+      <a href="#contato" class="hover:text-blue-600">Contato</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="text-center bg-gradient-to-b from-gray-100 to-gray-200 px-4 sm:px-6">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-4xl sm:text-5xl md:text-6xl font-bold mb-4 sm:mb-6">A camisa que entende o seu corpo</h2>
+      <p class="text-lg sm:text-xl text-gray-600 mb-6 sm:mb-12">Tecnologia, conforto e performance em qualquer clima.</p>
+      <a href="#sobre" class="px-6 py-3 sm:px-8 sm:py-4 bg-blue-600 text-white rounded-full font-semibold hover:bg-blue-700 transition">Saiba Mais</a>
+    </div>
+  </section>
+
+  <!-- Sobre Section -->
+  <section id="sobre" class="bg-white px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-8 md:gap-12">
+      <div class="md:w-1/2">
+        <h3 class="text-3xl sm:text-4xl font-bold mb-4">Sobre a ThermoFlex</h3>
+        <p class="text-gray-600 leading-relaxed">
+          A ThermoFlex é uma camisa inteligente que se adapta automaticamente à temperatura do corpo e do ambiente, garantindo conforto térmico ideal em qualquer situação. 
+          Com fibras termoativas, sensores ultrafinos e microchip invisível, ela regula seu comportamento sem esforço do usuário.
+        </p>
+      </div>
+      <div class="md:w-1/2 flex justify-center">
+        <img src="imagens/pretasobre.png" alt="Camisa preta ThermoFlex" class="rounded-2xl shadow-lg w-4/5 sm:w-3/4 md:w-2/3">
+      </div>
+    </div>
+  </section>
+
+  <!-- Tecnologia Section -->
+  <section id="inovacao" class="bg-gray-100 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto text-center">
+      <h3 class="text-3xl sm:text-4xl font-bold mb-4 sm:mb-6">Tecnologia ThermoFlex</h3>
+      <p class="text-gray-600 max-w-3xl mx-auto mb-8 sm:mb-12 leading-relaxed text-sm sm:text-base">
+        Fibras que se expandem ou contraem conforme a temperatura, sensores que monitoram corpo e ambiente, e microbaterias sustentáveis fazem da ThermoFlex o futuro das roupas inteligentes.
+        Ajuste o modo pelo aplicativo ThermoApp: esporte, descanso ou inverno, sempre com conforto ideal.
+      </p>
+
+      <!-- Cards Interativos dos Modos -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8 mb-8 sm:mb-12">
+        <div class="bg-white rounded-2xl shadow-lg p-4 sm:p-6 transform transition duration-300 hover:-translate-y-2 hover:shadow-2xl">
+          <h4 class="text-lg sm:text-xl font-bold mb-1 sm:mb-2">Modo Esporte</h4>
+          <p class="text-gray-600 text-sm sm:text-base">Ventilação extra e absorção rápida de umidade para máxima performance.</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-lg p-4 sm:p-6 transform transition duration-300 hover:-translate-y-2 hover:shadow-2xl">
+          <h4 class="text-lg sm:text-xl font-bold mb-1 sm:mb-2">Modo Inverno</h4>
+          <p class="text-gray-600 text-sm sm:text-base">Camadas isolantes internas ativadas automaticamente para aquecer você.</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-lg p-4 sm:p-6 transform transition duration-300 hover:-translate-y-2 hover:shadow-2xl">
+          <h4 class="text-lg sm:text-xl font-bold mb-1 sm:mb-2">Modo Descanso</h4>
+          <p class="text-gray-600 text-sm sm:text-base">Ajuste suave de temperatura para relaxar em casa ou no escritório.</p>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row justify-center gap-4 sm:gap-6">
+        <a href="#produtos" class="px-6 py-3 sm:px-8 sm:py-4 bg-green-600 text-white rounded-full font-semibold hover:bg-green-700 transition">Ver Produtos</a>
+        <a href="#contato" class="px-6 py-3 sm:px-8 sm:py-4 bg-blue-600 text-white rounded-full font-semibold hover:bg-blue-700 transition">Fale Conosco</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Produtos Preview -->
+  <section id="produtos" class="bg-white px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto text-center">
+      <h3 class="text-3xl sm:text-4xl font-bold mb-8 sm:mb-12">Conheça as cores da nova geração</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8">
+        <div class="bg-white rounded-2xl shadow-lg p-4 transform transition duration-300 hover:-translate-y-2 hover:shadow-2xl">
+          <img src="imagens/preta.png" alt="Camisa preta" class="rounded-xl w-full mb-4">
+          <p class="font-semibold">Preta</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-lg p-4 transform transition duration-300 hover:-translate-y-2 hover:shadow-2xl">
+          <img src="imagens/branca.png" alt="Camisa branca" class="rounded-xl w-full mb-4">
+          <p class="font-semibold">Branca</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-lg p-4 transform transition duration-300 hover:-translate-y-2 hover:shadow-2xl">
+          <img src="imagens/azul.png" alt="Camisa azul" class="rounded-xl w-full mb-4">
+          <p class="font-semibold">Azul</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-lg p-4 transform transition duration-300 hover:-translate-y-2 hover:shadow-2xl">
+          <img src="imagens/vinho.png" alt="Camisa vinho" class="rounded-xl w-full mb-4">
+          <p class="font-semibold">Vinho</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato Section -->
+  <section id="contato" class="bg-gray-900 text-white flex flex-col justify-center items-center py-12">
+    <h3 class="text-3xl sm:text-4xl font-bold mb-4 sm:mb-6">Contato</h3>
+    <div class="flex items-center gap-2 text-xl sm:text-2xl">
+      <img src="imagens/insta.png" alt="Instagram" class="h-6 w-6 sm:h-8 sm:w-8">
+      <span>@thermoflex</span>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 text-center py-6">
+    <p class="text-sm">© 2025 ThermoFlex. Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
